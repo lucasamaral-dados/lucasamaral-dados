@@ -4,7 +4,7 @@
 
 - 🌐 **Portfólio completo (painéis interativos e relatórios):** [lucasamaral-dados.vercel.app](https://lucasamaral-dados.vercel.app/)
 - 💼 **LinkedIn:** [linkedin.com/in/lucas-amaral-dados](https://www.linkedin.com/in/lucas-amaral-dados/)
-- 📧 **Contato:** lucas21amaral@gmail.com
+- 📧 **Contato:** lucasamaral.dados@gmail.com
 
 ### 🚀 Destaques em Produção (65–90 h/mês liberadas)
 - **Infrações da frota (Python + Playwright):** consulta simultânea de 96 veículos no SENATRAN e DETRAN-RS com 1 clique (~2 h/dia → imediato, sem armazenar CPF/CNH — LGPD).
